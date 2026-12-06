@@ -251,10 +251,6 @@ Ideas listed in the original project include:
 - 📌 Online book reservations
 - 💬 Member feedback and book suggestions
 
-## 📚 Reference
-
-This repository is based on the **Library Management System** Computer Science project document (SSCE 2024–2025). The original document's sample outputs are shown on pages 46–54.
-
 ## 🤝 Contributions
 
 Suggestions and improvements are welcome. If you find a bug or want to propose an enhancement, open an issue or submit a pull request.
